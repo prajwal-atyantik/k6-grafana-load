@@ -1,0 +1,27 @@
+{
+  "name": "k6-load-testing",
+  "version": "1.0.0",
+  "description": "Load testing suite for shop.se.com using K6 and Grafana",
+  "scripts": {
+    "test:quick": "k6 run --vus 10 --duration 5m scripts/load-test.js",
+    "test:medium": "k6 run --vus 50 --duration 10m scripts/load-test.js",
+    "test:full": "k6 run scripts/load-test.js",
+    "test:metrics": "k6 run scripts/advanced-metrics.js",
+    "k6:version": "k6 version",
+    "setup": "node local-setup.bat"
+  },
+  "keywords": [
+    "k6",
+    "load-testing",
+    "performance",
+    "grafana",
+    "prometheus",
+    "influxdb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/k6": "^0.50.0",
+    "typescript": "^5.0.0"
+  }
+}

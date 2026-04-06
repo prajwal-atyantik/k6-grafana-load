@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>K6 Load Test Report</title>
+  <style>
+    * { margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f0f2f5; }
+    header { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 30px; text-align: center; }
+    .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+    .section { background: white; margin: 15px 0; padding: 25px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .section h2 { color: #667eea; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-bottom: 15px; }
+    .metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 15px 0; }
+    .metric-card { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 20px; border-radius: 8px; text-align: center; }
+    .metric-value { font-size: 28px; font-weight: bold; margin: 10px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid #e0e0e0; }
+    th { background: #f5f5f5; font-weight: bold; }
+    tr:hover { background: #f9f9f9; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>K6 Load Test Report</h1>
+    <p>Generated: 5/4/2026, 6:58:18 pm</p>
+  </header>
+  <div class="container">
+    <div class="section">
+      <h2>Executive Summary</h2>
+      <div class="metric-grid">
+        <div class="metric-card">
+          <div>Total Data Points</div>
+          <div class="metric-value">67125</div>
+        </div>
+        <div class="metric-card">
+          <div>Avg Response Time</div>
+          <div class="metric-value">508.59ms</div>
+        </div>
+        <div class="metric-card">
+          <div>P95 Response Time</div>
+          <div class="metric-value">890.32ms</div>
+        </div>
+        <div class="metric-card">
+          <div>Unique Metrics</div>
+          <div class="metric-value">17</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>HTTP Performance Metrics</h2>
+      <table>
+        <tr>
+          <th>Metric</th>
+          <th>Samples</th>
+          <th>Min</th>
+          <th>Avg</th>
+          <th>P50</th>
+          <th>P95</th>
+          <th>P99</th>
+          <th>Max</th>
+        </tr><tr><td><strong>http_req_duration</strong></td><td>5446</td><td>268.75ms</td><td>508.59ms</td><td>470.19ms</td><td>890.32ms</td><td>1347.46ms</td><td>60000.54ms</td></tr><tr><td><strong>http_req_blocked</strong></td><td>5446</td><td>0.00ms</td><td>1.61ms</td><td>0.00ms</td><td>0.00ms</td><td>0.00ms</td><td>450.81ms</td></tr><tr><td><strong>http_req_connecting</strong></td><td>5446</td><td>0.00ms</td><td>0.05ms</td><td>0.00ms</td><td>0.00ms</td><td>0.00ms</td><td>17.63ms</td></tr><tr><td><strong>http_req_sending</strong></td><td>5446</td><td>0.00ms</td><td>0.12ms</td><td>0.00ms</td><td>0.60ms</td><td>1.55ms</td><td>3.41ms</td></tr><tr><td><strong>http_req_waiting</strong></td><td>5446</td><td>268.22ms</td><td>482.67ms</td><td>447.94ms</td><td>716.89ms</td><td>1141.46ms</td><td>60000.54ms</td></tr><tr><td><strong>http_req_receiving</strong></td><td>5446</td><td>0.00ms</td><td>25.80ms</td><td>16.09ms</td><td>82.12ms</td><td>309.26ms</td><td>2337.40ms</td></tr></table></div>
+    <div class="section">
+      <h2>All Captured Metrics (17)</h2>
+      <table>
+        <tr><th>Metric Name</th><th>Sample Count</th><th>Min</th><th>Avg</th><th>Max</th></tr><tr><td><strong>checks</strong></td><td>9807</td><td>0.00</td><td>1.00</td><td>1.00</td></tr><tr><td><strong>data_received</strong></td><td>1090</td><td>455808.00</td><td>606575.76</td><td>614555.00</td></tr><tr><td><strong>data_sent</strong></td><td>1090</td><td>791.00</td><td>1386.76</td><td>4202.00</td></tr><tr><td><strong>group_duration</strong></td><td>3269</td><td>457.34</td><td>851.16</td><td>60001.92</td></tr><tr><td><strong>http_req_blocked</strong></td><td>5446</td><td>0.00</td><td>1.61</td><td>450.81</td></tr><tr><td><strong>http_req_connecting</strong></td><td>5446</td><td>0.00</td><td>0.05</td><td>17.63</td></tr><tr><td><strong>http_req_duration</strong></td><td>5446</td><td>268.75</td><td>508.59</td><td>60000.54</td></tr><tr><td><strong>http_req_failed</strong></td><td>5446</td><td>0.00</td><td>0.00</td><td>1.00</td></tr><tr><td><strong>http_req_receiving</strong></td><td>5446</td><td>0.00</td><td>25.80</td><td>2337.40</td></tr><tr><td><strong>http_req_sending</strong></td><td>5446</td><td>0.00</td><td>0.12</td><td>3.41</td></tr><tr><td><strong>http_req_tls_handshaking</strong></td><td>5446</td><td>0.00</td><td>1.48</td><td>422.46</td></tr><tr><td><strong>http_req_waiting</strong></td><td>5446</td><td>268.22</td><td>482.67</td><td>60000.54</td></tr><tr><td><strong>http_reqs</strong></td><td>5446</td><td>1.00</td><td>1.00</td><td>1.00</td></tr><tr><td><strong>iteration_duration</strong></td><td>1089</td><td>4917.82</td><td>5555.45</td><td>64420.28</td></tr><tr><td><strong>iterations</strong></td><td>1089</td><td>1.00</td><td>1.00</td><td>1.00</td></tr><tr><td><strong>vus</strong></td><td>330</td><td>1.00</td><td>18.42</td><td>20.00</td></tr><tr><td><strong>vus_max</strong></td><td>330</td><td>20.00</td><td>20.00</td><td>20.00</td></tr></table></div>
+  </div>
+</body>
+</html>

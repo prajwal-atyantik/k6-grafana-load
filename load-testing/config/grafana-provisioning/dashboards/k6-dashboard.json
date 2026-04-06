@@ -1,0 +1,45 @@
+{
+  "dashboard": {
+    "title": "K6 Load Testing - Shop SE",
+    "version": 1,
+    "timezone": "browser",
+    "panels": [
+      {
+        "id": 1,
+        "title": "Request Rate",
+        "targets": [
+          {
+            "expr": "rate(k6_requests_total[1m])"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Error Rate",
+        "targets": [
+          {
+            "expr": "rate(k6_requests_failed[1m])"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Response Time P95",
+        "targets": [
+          {
+            "expr": "k6_request_duration{quantile=\"0.95\"}"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Active VUs",
+        "targets": [
+          {
+            "expr": "k6_vus"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scenarios": [
+    {
+      "name": "light",
+      "vus": 10,
+      "duration": "1m"
+    },
+    {
+      "name": "medium",
+      "vus": 20,
+      "duration": "5m"
+    },
+    {
+      "name": "heavy",
+      "vus": 50,
+      "duration": "10m"
+    }
+  ]
+}

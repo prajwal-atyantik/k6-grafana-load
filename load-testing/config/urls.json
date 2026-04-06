@@ -1,0 +1,41 @@
+{
+  "baseUrl": "https://shop.se.com/pro/us/en",
+  "endpoints": [
+    {
+      "name": "homepage",
+      "path": "/",
+      "method": "GET"
+    },
+    {
+      "name": "products",
+      "path": "/products",
+      "method": "GET"
+    },
+    {
+      "name": "search",
+      "path": "/search?q=item",
+      "method": "GET"
+    }
+  ],
+  "graphql": {
+    "baseUrl": "https://ecommerce-nam.se.com/graphql/",
+    "method": "POST",
+    "queries": [
+      {
+        "name": "Products Query",
+        "query": "query Products($url_key: String) { products(filter: {url_key: {eq: $url_key}}) { items { msrp price_range { minimum_price { regular_price { value currency __typename } __typename } __typename } __typename } __typename } }",
+        "variables": {
+          "url_key": "contactor-tesys-deca-3p-3-no-ac-3-ac-3e-400v-65a-120v-ac-60hz-coil-screw-clamp-terminals"
+        }
+      }
+    ]
+  },
+  "thresholds": {
+    "http_req_duration": [
+      "p(95)<1500",
+      "p(99)<2500"
+    ],
+    "http_req_failed": ["rate<0.20"],
+    "http_reqs": ["rate>5"]
+  }
+}
